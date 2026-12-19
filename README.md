@@ -6,7 +6,7 @@ I'm a developer interested in **AI, Agents, developer tools and full-stack engin
 
 I enjoy turning ideas into things that actually work — exploring new technologies, building products from scratch, and continuously polishing the details.
 
-When I'm away from the keyboard, you'll probably find me watching or playing **football ⚽ and basketball 🏀**.
+When I'm away from the keyboard, you'll probably find me watching or playing **football ⚽ / basketball 🏀**.
 I like the competition, teamwork and unpredictability of sports — pretty much the same things that make building software interesting.
 
 * 🤖 Exploring **AI Agents, RAG & LLM Applications**
