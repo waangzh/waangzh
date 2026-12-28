@@ -1,6 +1,6 @@
 # Hi, I'm waangzh 👋
 
-> Building practical AI products, agent systems, and developer tools.
+> Building practical AI products, agent systems, and developer tools
 
 I'm a developer interested in **AI, Agents, developer tools and full-stack engineering**.
 
