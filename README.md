@@ -1,24 +1,41 @@
 # Hi, I'm waangzh 👋
 
-> Building practical AI products, agent systems, and developer tools
+I build **AI agents, developer tools, and products I use myself.**
 
-I'm a developer interested in **AI, Agents, developer tools and full-stack engineering**.
+I'm particularly interested in LLM internals, reliable agent systems, and how AI agents communicate and collaborate.
 
-I enjoy turning ideas into things that actually work — exploring new technologies, building products from scratch, and continuously polishing the details.
+I enjoy building things from scratch, exploring new ideas, and polishing the little details that make software feel good to use.
 
-When I'm away from the keyboard, you'll probably find me watching or playing **football ⚽ / basketball 🏀**.
-I like the competition, teamwork and unpredictability of sports — pretty much the same things that make building software interesting.
+<p>
+  <samp>
+    <a href="https://waangzh.github.io/">website</a> ·
+    <a href="https://waang.top/">blog</a> ·
+    <a href="https://github.com/waangzh?tab=repositories">projects</a>
+  </samp>
+</p>
 
-* 🤖 Exploring **AI Agents, RAG & LLM Applications**
-* 🛠️ Building **developer tools and practical AI products**
-* 🧠 Interested in **LLM internals & reliable agent systems**
-* ⚽ Football enthusiast
-* 🏀 Basketball enthusiast
-* 🔨 Always tinkering with something new
+### Things I've built
 
-> Code. Build. Play. Repeat.
+- 🔖 **[ReMarks](https://github.com/waangzh/re-bookmarks)** — An AI-powered browser extension that helps you organize bookmarks and find them by what you remember.
+- 🔍 **[Rivu](https://github.com/waangzh/Rivu)** — A repository-aware AI code review agent that independently verifies findings against source code.
 
-## 👾 Contributions
+### What I'm exploring
+
+- 🤖 **AI Agents** — reasoning, memory, tool use, and multi-agent collaboration.
+- 🧠 **LLMs** — model internals, RAG, and practical applications.
+- 🛠️ **Developer Tools** — making everyday development a little more enjoyable.
+
+### Beyond the keyboard
+
+When I'm not coding, you'll probably find me watching or playing **football ⚽ and basketball 🏀**.
+
+I love the teamwork, competition, and unpredictability of sports — and occasionally bringing that same energy into building software.
+
+<br>
+
+<p align="center">
+  <samp>Code. Build. Play. Repeat.</samp>
+</p>
 
 <picture>
   <source
@@ -31,6 +48,7 @@ I like the competition, teamwork and unpredictability of sports — pretty much 
   />
   <img
     alt="Pac-Man contribution graph"
+    width="100%"
     src="https://raw.githubusercontent.com/waangzh/waangzh/output/pacman-contribution-graph.svg"
   />
 </picture>
